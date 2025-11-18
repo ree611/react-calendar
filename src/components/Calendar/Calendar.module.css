@@ -1,0 +1,75 @@
+/* Calendar.module.css - compact monospaced/terminal-like feel similar to example images */
+
+.calendar {
+  width: 280px;               /* compact width; adjust as needed */
+  background: #0f1720;        /* dark background like your images */
+  color: #d2dbe0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+  border-radius: 6px;
+  padding: 8px;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+/* Month + Year header */
+.header {
+  text-align: left;
+  font-weight: 600;
+  padding: 6px 8px;
+  font-size: 14px;
+  color: #e6eef6;
+}
+
+/* Weekday header row */
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  padding: 4px 4px 6px 4px;
+  font-size: 12px;
+  color: #a8b6bf;
+}
+
+.weekday {
+  text-align: left;
+  padding-left: 6px;
+}
+
+/* Grid of date cells */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  font-size: 12px;
+  padding: 2px 4px 8px 4px;
+}
+
+/* generic cell styling */
+.cell {
+  min-height: 26px;
+  line-height: 26px;
+  padding: 2px 6px;
+  text-align: left;
+  color: #cbd9e0;
+  border-radius: 4px;
+}
+
+/* empty leading/trailing cells */
+.empty {
+  color: rgba(203,217,224,0.12);
+}
+
+/* day number within cell (keeps numbers aligned) */
+.dayNumber {
+  display: inline-block;
+  width: 20px;
+  text-align: center;
+}
+
+/* highlighted selected date */
+.selected {
+  background: #e6eef6; /* light highlight like sample */
+  color: #0f1720;
+  font-weight: 700;
+  border-radius: 4px;
+}
